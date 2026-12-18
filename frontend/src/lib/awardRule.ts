@@ -17,3 +17,4 @@ export function awardFromVotes(votes: readonly bigint[], quorum: number): bigint
   return sorted[Math.floor((quorum - 1) / 2)];
 }
 
+export const canaryUnusedExport = 'nobody imports this';
